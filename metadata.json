@@ -1,0 +1,5 @@
+{
+  "name": "ChromeTech Inventory System v6.0",
+  "description": "A cyberpunk-themed inventory and business management system that provides a comprehensive suite of tools for stock control, sales tracking, customer management, and technical support, all powered by a mock Google Sheets backend.",
+  "requestFramePermissions": []
+}
